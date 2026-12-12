@@ -1,0 +1,15 @@
+{
+  "name": "fairslot-monorepo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "FairSlot — The Intelligent Marketplace Visibility Allocator",
+  "scripts": {
+    "dev:backend": "npm --prefix backend run dev",
+    "start:backend": "npm --prefix backend start",
+    "dev:frontend": "npm --prefix frontend run dev",
+    "build:frontend": "npm --prefix frontend run build",
+    "test:backend": "npm --prefix backend test",
+    "demo:m1": "npm --prefix backend run demo:m1",
+    "demo:m2": "npm --prefix backend run demo:m2"
+  }
+}

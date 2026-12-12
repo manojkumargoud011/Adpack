@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: fairslot-backend
+    runtime: node
+    rootDir: backend
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: MONGODB_URI
+        sync: false
+      - key: USE_JSON_FALLBACK
+        value: "false"

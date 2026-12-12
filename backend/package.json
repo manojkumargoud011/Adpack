@@ -1,0 +1,28 @@
+{
+  "name": "fairslot-backend",
+  "version": "1.0.0",
+  "description": "FairSlot — The Intelligent Marketplace Visibility Allocator (Backend & Algorithms)",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "demo:m1": "node src/algorithms/demoMilestone1.js",
+    "demo:m2": "node src/algorithms/demoMilestone2.js",
+    "test:m1": "node --test tests/algorithms.test.js",
+    "test:m2": "node --test tests/benchmark.test.js",
+    "test": "node --test tests/*.test.js"
+  },
+  "keywords": [
+    "knapsack",
+    "dynamic-programming",
+    "marketplace",
+    "ad-allocation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "mongoose": "^9.13.4"
+  }
+}

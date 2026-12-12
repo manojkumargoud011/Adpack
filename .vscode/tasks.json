@@ -1,0 +1,26 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "FairSlot: Start Backend",
+      "type": "shell",
+      "command": "npm --prefix backend run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "FairSlot: Start Frontend",
+      "type": "shell",
+      "command": "npm --prefix frontend run dev",
+      "isBackground": true,
+      "problemMatcher": []
+    },
+    {
+      "label": "FairSlot: Run All Tests",
+      "type": "shell",
+      "command": "npm --prefix backend test",
+      "group": "test",
+      "problemMatcher": []
+    }
+  ]
+}
